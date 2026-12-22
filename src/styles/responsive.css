@@ -1,0 +1,52 @@
+@media (min-width: 1700px) {
+  body { font-size: 17px; }
+  .wrap { width: 1480px; }
+  .hero h1 { font-size: 58px; }
+}
+@media (max-width: 1024px) {
+  .nav-links, .nav-cta { display: none; }
+  .burger { display: inline-flex; }
+  .hero { padding-top: 108px; min-height: 0; }
+  .hero-grid, .split, .growth-grid, .contact-grid { grid-template-columns: minmax(0,1fr); }
+  .hero h1 { font-size: clamp(28px, 6.4vw, 58px); }
+  .hero-visual { width: 100%; max-width: 600px; justify-self: center; }
+  .category { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .cat-head { position: static; display: grid; grid-template-columns: auto minmax(0,1fr); gap: 6px 20px; align-items: center; }
+  .cat-head h3 { margin: 0; }
+  .cat-head p { grid-column: 1 / -1; }
+  .reasons { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .reasons li.major { min-height: 280px; }
+  .clients { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .timeline { padding-left: 28px; }
+  .track { position: absolute; left: 6px; top: 0; bottom: 0; width: 2px; height: auto; }
+  .timeline ol { grid-template-columns: minmax(0,1fr); }
+  .timeline li { padding-top: 0; }
+  .timeline li::before { left: -28px; top: 8px; }
+}
+@media (max-width: 640px) {
+  .strip ul { display: grid; grid-template-columns: 1fr; }
+  .actions .btn, .cta-row .btn, .growth .btn, .details > .btn { width: 100%; }
+  .caps li { grid-template-columns: 56px minmax(0,1fr); }
+  .caps .thumb { display: none; }
+  .cat-nav { display: grid; }
+  .cat-nav button { text-align: left; }
+  .services, .reasons, .clients, .ticks, .gallery { grid-template-columns: minmax(0,1fr); }
+  .service { flex-direction: row; }
+  .service-art { width: 76px; flex: none; height: auto; align-items: start; padding-top: 24px; }
+  .service .thumb { width: 64px; height: 48px; }
+  .service-body { padding: 20px 16px 12px; min-width: 0; }
+  .reasons li.major { grid-column: auto; min-height: 0; }
+  .cta-row { flex-direction: column; align-items: stretch; }
+  .backdrop { padding: 0; align-items: end; }
+  .modal { max-height: 94dvh; }
+  .details-head { flex-direction: column; align-items: flex-start; }
+  .form > .cell { grid-column: 1 / -1; }
+  .footer-grid { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 360px) {
+  .brand img { width: 124px; }
+  .service { flex-direction: column; }
+  .service-art { width: 100%; height: 96px; padding: 16px; }
+  .btn { padding: 0 18px; }
+}
